@@ -26,6 +26,10 @@ Built with C# WPF on the .NET Framework included with Windows. Rust was not used
 - Single instance and hidden from Alt+Tab
 - Catppuccin-style palette: `#0d0d1e` background, `#cdd6f4` text, `#89b4fa` accent
 
+## Download
+
+Grab the latest `GnomeBar.exe` from [Releases](https://github.com/ThearaGithub/GnomeBar/releases/latest). It is a single self-contained executable; nothing to install.
+
 ## Run
 
 1. Stop YASB first so the bars don't overlap:
